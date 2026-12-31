@@ -211,6 +211,13 @@ and:
 
 - real working Bluetooth Classic SPP.
 
+## Our other public projects
+
+- [eseries-cic-plugins-project](https://github.com/Maseg535/eseries-cic-plugins-project): Bluetooth, Android Auto, widgets and map styles for the BMW CIC head unit, installed from a USB stick. Beta, with a [project page](https://maseg535.github.io/eseries-cic-plugins-project/)
+- [S3-based-ethernet-adapter-for-Harman-mmis](https://github.com/Maseg535/S3-based-ethernet-adapter-for-Harman-mmis): USB network adapter for the CIC on an ESP32-S3, with Wi-Fi and a console over Bluetooth LE. Firmware files, experimental
+- [E90-and-e8x-DBC-mega-merge-project](https://github.com/Maseg535/E90-and-e8x-DBC-mega-merge-project): DBC file with the CAN messages of E90, E8x and E9x, and a [table to search in](https://maseg535.github.io/E90-and-e8x-DBC-mega-merge-project/can_ids_reference.html)
+- [c64x-emu](https://github.com/Maseg535/c64x-emu): simulator of the Texas Instruments C64x signal processor in C, with a model of the DM642
+
 ## Credits
 
 Notes and source examples authored with AI assistance from:
