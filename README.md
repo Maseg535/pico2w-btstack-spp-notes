@@ -218,6 +218,10 @@ and:
 - [E90-and-e8x-DBC-mega-merge-project](https://github.com/Maseg535/E90-and-e8x-DBC-mega-merge-project): DBC file with the CAN messages of E90, E8x and E9x, and a [table to search in](https://maseg535.github.io/E90-and-e8x-DBC-mega-merge-project/can_ids_reference.html)
 - [c64x-emu](https://github.com/Maseg535/c64x-emu): simulator of the Texas Instruments C64x signal processor in C, with a model of the DM642
 
+## License
+
+MIT, see [LICENSE](LICENSE). It covers the notes and the source files of this repository. BTstack and the Pico SDK are not included here and have their own licences; check BTstack's terms before commercial use.
+
 ## Credits
 
 Notes and source examples authored with AI assistance from:
